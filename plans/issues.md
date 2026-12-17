@@ -40,6 +40,12 @@ Gate-status questions live in the ladder:
 
 ## Open decisions (owner: nate)
 
+- [ ] the khem-view GUI: desktop vs web, the Rust UI
+      framework, the dependency-exception scope for the viewer
+      crate, and the data-supply route (a frame event vs save
+      files) - all answered by the story's research phase,
+      owner-signed ADRs before any crate exists:
+      [stories/viewer-gui.md](./stories/viewer-gui.md).
 - [ ] first world file name: primordial_pond.kem ("warm little
       pond" is Darwin's phrase for the setting) - open until the
       parser exists.

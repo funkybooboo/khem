@@ -77,7 +77,8 @@ critical path:
   trait implementations
 - tool family: khem-view, khem-log, khem-check, khem-build - one
   bin per crate, zero workspace dependencies, consuming the
-  NDJSON contract (ADR-0004, ADR-0008)
+  NDJSON contract (ADR-0004, ADR-0008); khem-view's eventual GUI
+  is storied (unscheduled): [stories/viewer-gui.md](./stories/viewer-gui.md)
 - publishing the khem crate to hold the crates.io name
   (ADR-0007), when there is something real to publish
 
